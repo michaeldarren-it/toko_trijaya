@@ -1,0 +1,556 @@
+/*
+ * Toko Trijaya - Global Responsive Styles
+ * Mobile-first responsive improvements
+ */
+
+/* Base Mobile Improvements */
+@media (max-width: 768px) {
+    /* General spacing */
+    body {
+        font-size: 14px;
+    }
+
+    /* Container & Content */
+    .container-fluid {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    /* Card header with multiple buttons */
+    .card-header .d-flex {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .card-header .gap-2 {
+        gap: 0.5rem !important;
+    }
+
+    /* Offcanvas improvements */
+    .offcanvas {
+        max-width: 85% !important;
+    }
+
+    .offcanvas-body {
+        font-size: 0.9rem;
+    }
+
+    /* Cards */
+    .card {
+        margin-bottom: 0.75rem;
+        box-shadow: 0 0.1rem 0.5rem rgba(0, 0, 0, 0.1) !important;
+    }
+
+    .card-body {
+        padding: 0.75rem;
+    }
+
+    .card-header {
+        padding: 0.6rem 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    .card-title {
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    /* Typography */
+    h1, .h1 {
+        font-size: 1.5rem;
+    }
+
+    h2, .h2 {
+        font-size: 1.3rem;
+    }
+
+    h3, .h3 {
+        font-size: 1.15rem;
+    }
+
+    h4, .h4 {
+        font-size: 1rem;
+    }
+
+    h5, .h5 {
+        font-size: 0.95rem;
+    }
+
+    h6, .h6 {
+        font-size: 0.85rem;
+    }
+
+    /* Buttons */
+    .btn {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .btn-lg {
+        padding: 0.6rem 0.9rem;
+        font-size: 0.95rem;
+    }
+
+    .btn-sm {
+        padding: 0.35rem 0.6rem;
+        font-size: 0.75rem;
+    }
+
+    .btn-group {
+        flex-wrap: wrap;
+        gap: 0.25rem;
+    }
+
+    .btn-group > .btn {
+        margin-right: 0;
+    }
+
+    /* Tables */
+    .table-responsive {
+        border: none;
+        -webkit-overflow-scrolling: touch;
+        margin-left: -0.75rem;
+        margin-right: -0.75rem;
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+
+    .table {
+        font-size: 0.8rem;
+    }
+
+    .table th,
+    .table td {
+        padding: 0.5rem 0.3rem;
+        vertical-align: middle;
+    }
+
+    .table thead th {
+        font-size: 0.75rem;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    /* Forms */
+    .form-control,
+    .form-select {
+        font-size: 0.9rem;
+        padding: 0.5rem 0.75rem;
+    }
+
+    .form-label {
+        font-size: 0.85rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .input-group {
+        font-size: 0.9rem;
+    }
+
+    .input-group-text {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    /* Badges */
+    .badge {
+        font-size: 0.7rem;
+        padding: 0.3rem 0.5rem;
+    }
+
+    /* Alerts */
+    .alert {
+        padding: 0.6rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .alert-heading {
+        font-size: 0.95rem;
+    }
+
+    /* Modals */
+    .modal-dialog {
+        margin: 0.5rem;
+    }
+
+    .modal-body {
+        padding: 0.75rem;
+    }
+
+    .modal-header {
+        padding: 0.75rem;
+    }
+
+    .modal-footer {
+        padding: 0.75rem;
+    }
+
+    .modal-title {
+        font-size: 1rem;
+    }
+
+    /* Dropdowns */
+    .dropdown-menu {
+        font-size: 0.85rem;
+    }
+
+    .dropdown-item {
+        padding: 0.4rem 1rem;
+    }
+
+    .dropdown-header {
+        font-size: 0.75rem;
+    }
+
+    /* Pagination */
+    .pagination {
+        font-size: 0.85rem;
+    }
+
+    .page-link {
+        padding: 0.4rem 0.6rem;
+    }
+
+    /* List groups */
+    .list-group-item {
+        padding: 0.6rem 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    /* Nav tabs */
+    .nav-tabs .nav-link {
+        font-size: 0.85rem;
+        padding: 0.5rem 0.75rem;
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+        font-size: 0.85rem;
+        padding: 0.5rem 0.75rem;
+    }
+
+    /* Progress bars */
+    .progress {
+        height: 1rem;
+        font-size: 0.7rem;
+    }
+
+    /* Tooltips & Popovers - ensure they're readable */
+    .tooltip-inner {
+        font-size: 0.8rem;
+        padding: 0.4rem 0.6rem;
+    }
+
+    .popover {
+        font-size: 0.85rem;
+    }
+
+    /* Custom utilities for mobile */
+    .text-mobile-small {
+        font-size: 0.75rem;
+    }
+
+    .text-mobile-tiny {
+        font-size: 0.7rem;
+    }
+
+    /* Flex utilities for mobile */
+    .d-mobile-block {
+        display: block !important;
+    }
+
+    .d-mobile-none {
+        display: none !important;
+    }
+
+    /* Spacing adjustments */
+    .mb-mobile-2 {
+        margin-bottom: 0.5rem !important;
+    }
+
+    .mt-mobile-2 {
+        margin-top: 0.5rem !important;
+    }
+
+    .p-mobile-2 {
+        padding: 0.5rem !important;
+    }
+
+    /* Gap utilities override for mobile */
+    .gap-2 {
+        gap: 0.5rem !important;
+    }
+
+    .gap-3 {
+        gap: 0.75rem !important;
+    }
+
+    /* Text truncate */
+    .text-truncate {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    /* Navbar improvements */
+    .navbar .container-fluid {
+        flex-wrap: nowrap;
+    }
+
+    .navbar-brand {
+        max-width: 50%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    /* User badge mobile */
+    .user-badge {
+        white-space: nowrap;
+    }
+
+    /* Flex wrap improvements */
+    .d-flex.justify-content-between {
+        gap: 0.5rem;
+    }
+
+    .d-flex.align-items-center {
+        flex-wrap: wrap;
+    }
+
+    /* Improved scroll behavior for tables */
+    .table-responsive {
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+    }
+
+    .table-responsive::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    .table-responsive::-webkit-scrollbar-track {
+        background: #f1f1f1;
+    }
+
+    .table-responsive::-webkit-scrollbar-thumb {
+        background: #888;
+        border-radius: 3px;
+    }
+
+    /* Improve tap targets */
+    .btn,
+    .form-control,
+    .form-select {
+        touch-action: manipulation;
+    }
+
+    /* Better visibility for active states on touch */
+    .btn:active,
+    .btn.active {
+        opacity: 0.8;
+        transform: scale(0.98);
+    }
+
+    /* Image responsiveness */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Prevent horizontal scroll */
+    body {
+        overflow-x: hidden;
+    }
+
+    .row {
+        margin-left: -0.5rem;
+        margin-right: -0.5rem;
+    }
+
+    .row > * {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+}
+
+/* Extra Small Mobile Devices */
+@media (max-width: 480px) {
+    body {
+        font-size: 13px;
+    }
+
+    .card-body {
+        padding: 0.5rem;
+    }
+
+    .card-header {
+        padding: 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    h1, .h1 {
+        font-size: 1.3rem;
+    }
+
+    h2, .h2 {
+        font-size: 1.15rem;
+    }
+
+    h3, .h3 {
+        font-size: 1rem;
+    }
+
+    h4, .h4 {
+        font-size: 0.95rem;
+    }
+
+    h5, .h5 {
+        font-size: 0.85rem;
+    }
+
+    h6, .h6 {
+        font-size: 0.8rem;
+    }
+
+    .btn {
+        padding: 0.4rem 0.6rem;
+        font-size: 0.8rem;
+    }
+
+    .btn-sm {
+        padding: 0.3rem 0.5rem;
+        font-size: 0.7rem;
+    }
+
+    .table {
+        font-size: 0.7rem;
+    }
+
+    .table th,
+    .table td {
+        padding: 0.4rem 0.25rem;
+    }
+
+    .form-control,
+    .form-select {
+        font-size: 0.85rem;
+        padding: 0.4rem 0.6rem;
+    }
+
+    .badge {
+        font-size: 0.65rem;
+        padding: 0.25rem 0.4rem;
+    }
+
+    .alert {
+        padding: 0.5rem;
+        font-size: 0.8rem;
+    }
+
+    .modal-body,
+    .modal-header,
+    .modal-footer {
+        padding: 0.5rem;
+    }
+
+    .list-group-item {
+        padding: 0.5rem;
+        font-size: 0.8rem;
+    }
+}
+
+/* Landscape mode on mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+    .modal-dialog {
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .modal-body {
+        max-height: 60vh;
+        overflow-y: auto;
+    }
+}
+
+/* Tablet Improvements */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .card-body {
+        padding: 1.25rem;
+    }
+
+    .table {
+        font-size: 0.9rem;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .sidebar,
+    .navbar,
+    .btn,
+    .back-to-top,
+    .pwa-banner,
+    .pwa-offline-indicator,
+    .pwa-sync-indicator {
+        display: none !important;
+    }
+
+    .main-content {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+
+    .card {
+        box-shadow: none !important;
+        border: 1px solid #dee2e6 !important;
+    }
+
+    .table {
+        font-size: 10pt;
+    }
+}
+
+/* Touch-friendly improvements */
+@media (hover: none) and (pointer: coarse) {
+    /* Increase tap targets for touch devices */
+    .btn {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    .form-control,
+    .form-select {
+        min-height: 44px;
+    }
+
+    a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .nav-link {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+}
+
+/* Dark mode support (if needed in future) */
+@media (prefers-color-scheme: dark) {
+    /* Add dark mode styles here if needed */
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
