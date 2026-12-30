@@ -8,6 +8,11 @@ return new class extends Migration
 {
     public function up(): void
     {
+        // Renamed so a fresh install runs in the right order. Skip databases that already have it.
+        if (Schema::hasTable('products')) {
+            return;
+        }
+
         Schema::create('products', function (Blueprint $table) {
             $table->bigIncrements('id');
             $table->string('name', 255);

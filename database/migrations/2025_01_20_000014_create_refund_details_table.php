@@ -8,6 +8,11 @@ class CreateRefundDetailsTable extends Migration
 {
     public function up()
     {
+        // Renamed so a fresh install runs in the right order. Skip databases that already have it.
+        if (Schema::hasTable('refund_details')) {
+            return;
+        }
+
         Schema::create('refund_details', function (Blueprint $table) {
             $table->bigIncrements('id');
             $table->foreignId('refund_id')->constrained('refunds')->onDelete('cascade');

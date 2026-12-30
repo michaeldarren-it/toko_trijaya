@@ -11,7 +11,7 @@ return new class extends Migration
         Schema::create('push_subscriptions', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->constrained()->cascadeOnDelete();
-            $table->text('endpoint')->unique();
+            $table->string('endpoint', 768)->unique(); // MySQL cannot index a text column without a length
             $table->text('p256dh');
             $table->text('auth');
             $table->string('user_agent')->nullable();

@@ -10,6 +10,7 @@ return new class extends Migration
     {
         Schema::table('refund_details', function (Blueprint $table) {
             // Drop old columns
+            $table->dropForeign(['transaction_detail_id']);
             $table->dropForeign(['product_id']);
             $table->dropColumn(['transaction_detail_id', 'product_id', 'unit_price']);
             
