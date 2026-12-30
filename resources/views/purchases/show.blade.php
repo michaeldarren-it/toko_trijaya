@@ -53,7 +53,7 @@
                     @foreach($purchase->details as $detail)
                         <tr>
                             <td>{{ $loop->iteration }}</td>
-                            <td>{{ $detail->product->name ?? '-' }} ({{ $detail->product->color->name ?? '-' }})</td>
+                            <td><x-kancing :color="$detail->product->color->name ?? null" />{{ $detail->product->name ?? '-' }} ({{ $detail->product->color->name ?? '-' }})</td>
                             <td>{{ $detail->quantity }}</td>
                             <td>Rp{{ number_format($detail->price, 0, ',', '.') }}</td>
                             <td>Rp{{ number_format($detail->subtotal ?? ($detail->quantity * $detail->price), 0, ',', '.') }}</td>

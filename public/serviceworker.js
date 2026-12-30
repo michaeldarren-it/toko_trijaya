@@ -3,7 +3,7 @@
    Versi: 2.2.1
    ============================================================ */
 
-const CACHE_VERSION = "2.2.2";
+const CACHE_VERSION = "2.3.0";
 const staticCacheName = `pwa-trijaya-v${CACHE_VERSION}-static`;
 const dynamicCacheName = `pwa-trijaya-v${CACHE_VERSION}-data`;
 

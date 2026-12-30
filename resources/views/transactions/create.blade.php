@@ -37,7 +37,7 @@
 
         <div class="row mb-4">
 
-            <div class="col-md-5">
+            <div class="col-lg-5">
                 <div class="card border-0 shadow-sm h-100">
                     <div class="card-header bg-white border-bottom py-2">
                         <h6 class="mb-0 fw-bold text-primary">
@@ -172,7 +172,7 @@
                                         {{-- Kolom Nama --}}
                                         <td>
                                             <div class="fw-semibold mb-1">
-                                                {{ $unit->product->name }}
+                                                <x-kancing :color="$unit->product->color?->name" />{{ $unit->product->name }}
                                                 <small class="text-muted">({{ $unit->product->color?->name ?? '-' }})</small>
                                             </div>
                                             <div class="mt-1">
@@ -228,7 +228,7 @@
             </div>
 
 
-            <div class="col-md-7">
+            <div class="col-lg-7">
                 <form id="transactionForm" method="POST" action="{{ route('transactions.store') }}"  >
                     @csrf
                     <h5>Detail Transaksi</h5>
@@ -553,8 +553,8 @@
 
     /* Landscape mode on mobile */
     @media (max-width: 768px) and (orientation: landscape) {
-        .row.mb-4 > .col-md-5,
-        .row.mb-4 > .col-md-7 {
+        .row.mb-4 > .col-lg-5,
+        .row.mb-4 > .col-lg-7 {
             max-height: 80vh;
             overflow-y: auto;
         }

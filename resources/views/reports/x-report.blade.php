@@ -205,7 +205,7 @@ document.addEventListener('DOMContentLoaded', function() {
             labels: ['Cash', 'Card', 'QRIS'],
             datasets: [{
                 data: [{{ $cash_amount }}, {{ $card_amount }}, {{ $qris_amount }}],
-                backgroundColor: ['#4e73df', '#1cc88a', '#36b9cc'],
+                backgroundColor: ['#fbbf3b', '#22315f', '#6e8fd0'],
                 hoverBackgroundColor: ['#2e59d9', '#17a673', '#2c9faf'],
                 hoverBorderColor: "rgba(234, 236, 244, 1)"
             }],
@@ -235,8 +235,8 @@ document.addEventListener('DOMContentLoaded', function() {
 .table-active { background-color: rgba(0,0,0,0.05); }
 .text-success { color: #28a745 !important; }
 .text-danger { color: #dc3545 !important; }
-.border-left-primary { border-left: 0.25rem solid #4e73df !important; }
-.border-left-success { border-left: 0.25rem solid #1cc88a !important; }
+.border-left-primary { border-left: 0.25rem solid #22315f !important; }
+.border-left-success { border-left: 0.25rem solid #1d7a55 !important; }
 .border-left-info { border-left: 0.25rem solid #36b9cc !important; }
 .border-left-warning { border-left: 0.25rem solid #f6c23e !important; }
 .text-xs { font-size: 0.7rem; }

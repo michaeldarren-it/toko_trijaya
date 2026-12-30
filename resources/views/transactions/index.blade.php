@@ -185,15 +185,15 @@
             <table class="table table-bordered table-hover table-sm">
                 <thead class="table-light">
                     <tr>
-                        <th width="3%" class="text-center">No</th>
-                        <th width="12%">Kode</th>
-                        <th width="12%">Tanggal</th>
-                        <th width="9%">Kasir</th>
-                        <th width="12%">Total</th>
-                        <th width="9%">Diskon</th>
-                        <th width="9%" class="text-center">Metode</th>
-                        <th width="9%" class="text-center">Status</th>
-                        <th width="15%" class="text-center">Aksi</th>
+                        <th class="text-center">No</th>
+                        <th>Kode</th>
+                        <th>Tanggal</th>
+                        <th>Kasir</th>
+                        <th>Total</th>
+                        <th>Diskon</th>
+                        <th class="text-center">Metode</th>
+                        <th class="text-center">Status</th>
+                        <th class="text-center">Aksi</th>
                     </tr>
                 </thead>
                 <tbody>

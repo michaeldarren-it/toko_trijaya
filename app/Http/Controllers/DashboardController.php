@@ -37,7 +37,7 @@ class DashboardController extends Controller
         $netIncome = $todayIncome - $todayRefund;
 
         // Produk terlaris dengan perhitungan diskon
-        $bestSellers = Product::withGlobalStock() // Load global stock untuk cek status
+        $bestSellers = Product::withGlobalStock()->with(['units', 'color']) // Load global stock untuk cek status
             ->with(['transactionDetails' => function($query) use ($utcStart, $utcEnd) {
                 $query->whereHas('transaction', function($q) use ($utcStart, $utcEnd) {
                     $q->whereBetween('created_at', [$utcStart, $utcEnd]);
@@ -61,13 +61,17 @@ class DashboardController extends Controller
                     $stockStatus = 'overstock'; // Orange/Warning
                 }
 
+                // Harga disimpan per satuan; pakai satuan terkecil
+                $price = $product->units->sortBy('conversion_value')->first()->price ?? 0;
+
                 return [
                     'id' => $product->id,
+                    'color' => $product->color->name ?? null,
                     'name' => $product->name,
-                    'price' => $product->price,
+                    'price' => $price,
                     'sold' => $totalSold,
                     'total_revenue' => $totalRevenue,
-                    'average_price' => $totalSold > 0 ? $totalRevenue / $totalSold : $product->price,
+                    'average_price' => $totalSold > 0 ? $totalRevenue / $totalSold : $price,
                     'stock_status' => $stockStatus, // Tambahkan status untuk warna
                     'global_stock' => $globalStock
                 ];

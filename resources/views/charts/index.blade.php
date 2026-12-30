@@ -135,29 +135,11 @@
             datasets: [{
                 label: 'Jumlah Terjual',
                 data: chartDataValues,
-                backgroundColor: [
-                    'rgba(78, 115, 223, 0.7)', 'rgba(54, 185, 204, 0.7)',
-                    'rgba(28, 200, 138, 0.7)', 'rgba(246, 194, 62, 0.7)',
-                    'rgba(231, 74, 59, 0.7)', 'rgba(142, 141, 145, 0.7)',
-                    'rgba(133, 135, 150, 0.7)', 'rgba(108, 117, 125, 0.7)',
-                    'rgba(253, 126, 20, 0.7)', 'rgba(111, 66, 193, 0.7)'
-                ],
-                borderColor: [
-                    'rgba(78, 115, 223, 1)', 'rgba(54, 185, 204, 1)',
-                    'rgba(28, 200, 138, 1)', 'rgba(246, 194, 62, 1)',
-                    'rgba(231, 74, 59, 1)', 'rgba(142, 141, 145, 1)',
-                    'rgba(133, 135, 150, 1)', 'rgba(108, 117, 125, 1)',
-                    'rgba(253, 126, 20, 1)', 'rgba(111, 66, 193, 1)'
-                ],
+                backgroundColor: '#22315f',
+                borderColor: '#22315f',
                 borderWidth: 1,
                 borderRadius: 4,
-                hoverBackgroundColor: [
-                    'rgba(78, 115, 223, 1)', 'rgba(54, 185, 204, 1)',
-                    'rgba(28, 200, 138, 1)', 'rgba(246, 194, 62, 1)',
-                    'rgba(231, 74, 59, 1)', 'rgba(142, 141, 145, 1)',
-                    'rgba(133, 135, 150, 1)', 'rgba(108, 117, 125, 1)',
-                    'rgba(253, 126, 20, 1)', 'rgba(111, 66, 193, 1)'
-                ],
+                hoverBackgroundColor: '#fbbf3b',
             }]
         };
 

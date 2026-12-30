@@ -179,7 +179,7 @@
                                     -
                                 @endif
                             </td>
-                            <td>{{ $product->name }} ({{ $product->color->name ?? '-' }})</td>
+                            <td><x-kancing :color="$product->color->name ?? null" />{{ $product->name }} ({{ $product->color->name ?? '-' }})</td>
                             <td>{{ $product->type->name ?? '-' }}</td>
                             <td>Rp{{ number_format($product->price_buy, 0, ',', '.') }}</td>
                             <td>{{ $product->supplier->name ?? '-' }}</td>

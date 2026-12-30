@@ -3,7 +3,7 @@
 @section('title', 'Tambah Produk')
 
 @section('content')
-<div class="card shadow-lg border-0">
+<div class="card">
     <div class="card-header bg-primary text-white py-3 d-flex justify-content-between align-items-center">
         <h5 class="m-0"><i class="bi bi-box-seam me-2"></i>Tambah Produk Baru</h5>
         <a href="{{ route('products.index') }}" class="btn btn-light btn-sm">
@@ -33,7 +33,7 @@
             @csrf
 
 
-            <div class="border-start border-4 border-primary ps-3 mb-4">
+            <div class="mb-4 pb-2">
                 <h6 class="fw-bold text-primary mb-3">Informasi Utama</h6>
                 <div class="row g-3">
                      <div class="col-md-5">
@@ -71,10 +71,10 @@
                         <input type="number" class="form-control" id="max_stock" name="max_stock" min="0" value="{{ old('max_stock') }}" required>
                     </div>
                 </div>
-            </div
+            </div>
 
 
-            <div class="border-start border-4 border-success ps-3 mb-4">
+            <div class="mb-4 pb-2">
                 <h6 class="fw-bold text-success mb-3">Variasi Satuan, Harga Jual, & Stok</h6>
 
                 <div id="unit-container">
@@ -167,7 +167,7 @@
             </div>
 
 
-            <div class="border-start border-4 border-warning ps-3 mb-4">
+            <div class="mb-4 pb-2">
                 <h6 class="fw-bold text-warning mb-3">Gambar Produk</h6>
                 <div class="col-md-6">
                     <input type="file" class="form-control" id="image" name="image" accept="image/*">
@@ -176,7 +176,7 @@
             </div>
 
 
-            <div class="border-start border-4 border-info ps-3 mb-4">
+            <div class="mb-4 pb-2">
                 <h6 class="fw-bold text-info mb-3">Deskripsi Produk</h6>
                 <textarea class="form-control" id="description" name="description" rows="3" placeholder="Tambahkan detail atau catatan tambahan...">{{ old('description') }}</textarea>
             </div>

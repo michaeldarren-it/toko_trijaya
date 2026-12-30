@@ -62,7 +62,7 @@
 
         <div class="row mb-4 g-4 align-items-start">
             {{-- Kolom Kiri: Pencarian Produk (5/12) --}}
-            <div class="col-md-5">
+            <div class="col-lg-5">
                 <div class="card border-0 shadow-sm h-100 d-flex flex-column">
                     <div class="card-header bg-white border-bottom py-2">
                         <h6 class="mb-0 fw-bold text-primary">
@@ -238,7 +238,7 @@
             </div>
 
             {{-- Kolom Kanan: Detail Produk Pembelian (7/12) --}}
-            <div class="col-md-7">
+            <div class="col-lg-7">
                 <form id="purchaseStoreForm" action="{{ route('purchases.store') }}" method="POST">
                     @csrf
                     <div class="card border-0 shadow-sm h-100 d-flex flex-column">

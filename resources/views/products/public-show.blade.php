@@ -47,7 +47,7 @@
             font-weight: bold;
         }
         .no-image {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #22315f;
             color: white;
             display: flex;
             align-items: center;

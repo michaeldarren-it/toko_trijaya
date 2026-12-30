@@ -9,7 +9,7 @@
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #22315f;
             min-height: 100vh;
             display: flex;
             align-items: center;
@@ -27,7 +27,7 @@
         }
         .offline-icon {
             font-size: 80px;
-            color: #667eea;
+            color: #22315f;
             margin-bottom: 20px;
         }
         h1 {
@@ -39,7 +39,7 @@
             margin-bottom: 30px;
         }
         .btn-retry {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #22315f;
             border: none;
             color: white;
             padding: 12px 30px;

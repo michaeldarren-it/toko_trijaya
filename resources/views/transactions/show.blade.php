@@ -155,7 +155,7 @@
                     @foreach($transaction->details as $detail)
                         <tr>
                             <td>{{ $loop->iteration }}</td>
-                            <td>{{ $detail->product->name }} ({{ $detail->product->color->name }})</td>
+                            <td><x-kancing :color="$detail->product->color->name ?? null" />{{ $detail->product->name }} ({{ $detail->product->color->name }})</td>
                             <td>{{ $detail->product->type->name }}</td>
                             <td>{{ number_format($detail->quantity, 0, ',', '.') }} ({{ $detail->unit_name }}) </td>
                             <td>Rp {{ number_format($detail->price, 0, ',', '.') }}</td>

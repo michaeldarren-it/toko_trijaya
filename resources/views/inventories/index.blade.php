@@ -199,6 +199,7 @@
                             @endif
                         </td> --}}
                         <td>
+                            <x-kancing :color="$unit->product->color->name ?? null" />
                             <a href="{{ route('inventories.show', $unit) }}">
                                 {{ $unit->product->name }} ({{ $unit->product->color->name ?? '-' }})
                             </a>

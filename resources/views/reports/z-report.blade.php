@@ -151,7 +151,7 @@
                 labels: ['Cash', 'Card', 'QRIS'],
                 datasets: [{
                     data: [{{ $cash_amount }}, {{ $card_amount }}, {{ $qris_amount }}],
-                    backgroundColor: ['#4e73df', '#1cc88a', '#36b9cc'],
+                    backgroundColor: ['#fbbf3b', '#22315f', '#6e8fd0'],
                     hoverBackgroundColor: ['#2e59d9', '#17a673', '#2c9faf'],
                 }]
             },

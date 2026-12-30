@@ -58,7 +58,7 @@
                         @forelse($productColors as $index => $color)
                         <tr>
                             <td>{{ $productColors->firstItem() + $index }}</td>
-                            <td>{{ $color->name }}</td>
+                            <td><x-kancing :color="$color->name" />{{ $color->name }}</td>
                             <td>
                                 <a href="{{ route('product_colors.edit', $color->id) }}" class="btn btn-warning btn-sm">
                                     <i class="bi bi-pencil"></i> Edit
