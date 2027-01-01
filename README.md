@@ -80,7 +80,7 @@ Toko Trijaya solves these problems by providing a fully integrated and automated
 ## Installation
 
 ```bash
-git clone https://github.com/Heghkerr/toko_trijaya.git
+git clone https://github.com/michaeldarren-it/toko_trijaya.git
 cd toko_trijaya
 
 composer install
